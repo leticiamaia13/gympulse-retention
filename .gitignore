@@ -6,3 +6,4 @@ data/raw/*.csv
 data/*.db
 models/*.pkl
 mlruns/
+mlflow.db
